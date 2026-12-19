@@ -18,8 +18,8 @@ if (!UUID_BUF) {
 
 function nodeList(req) {
   const nodes = [];
-  if (process.env.US_HOST) nodes.push({ host: process.env.US_HOST.trim(), remark: '美国加利福尼亚机房' });
-  if (process.env.SG_HOST) nodes.push({ host: process.env.SG_HOST.trim(), remark: '新加坡机房' });
+  if (process.env.US_HOST) nodes.push({ host: process.env.US_HOST.trim(), remark: process.env.US_REMARK || '美国机房' });
+  if (process.env.SG_HOST) nodes.push({ host: process.env.SG_HOST.trim(), remark: process.env.SG_REMARK || '新加坡机房' });
   if (nodes.length) return nodes;
   const host = (req.headers.host || '').split(':')[0];
   return host ? [{ host, remark: '节点' }] : [];

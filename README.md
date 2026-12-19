@@ -1,6 +1,6 @@
 # railway-vless-node
 
-Minimal Node web app for Railway.
+Minimal Node web app, deployable on Render (see `render.yaml`) or Railway.
 
 - `GET /` returns `ok`
 - `GET /ws` (WebSocket upgrade) speaks VLESS (TCP and UDP commands)

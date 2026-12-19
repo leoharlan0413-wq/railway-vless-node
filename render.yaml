@@ -1,0 +1,41 @@
+services:
+  - type: web
+    name: node-us-oregon
+    runtime: node
+    plan: free
+    region: oregon
+    branch: main
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: UUID
+        sync: false
+      - key: US_HOST
+        sync: false
+      - key: SG_HOST
+        sync: false
+      - key: US_REMARK
+        value: 美国俄勒冈机房
+      - key: SG_REMARK
+        value: 新加坡机房
+  - type: web
+    name: node-singapore
+    runtime: node
+    plan: free
+    region: singapore
+    branch: main
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: UUID
+        sync: false
+      - key: US_HOST
+        sync: false
+      - key: SG_HOST
+        sync: false
+      - key: US_REMARK
+        value: 美国俄勒冈机房
+      - key: SG_REMARK
+        value: 新加坡机房
