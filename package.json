@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"Minimal Node web app: / returns ok, /ws is VLESS over WebSocket, /sub returns a base64 subscription.","engines":{"node":">=18"},"main":"index.js","name":"railway-vless-node","private":true,"scripts":{"start":"node index.js"},"version":"1.0.0"}

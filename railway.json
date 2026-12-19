@@ -1,0 +1,1 @@
+{"$schema":"https://railway.com/railway.schema.json","deploy":{"healthcheckPath":"/","healthcheckTimeout":30,"restartPolicyMaxRetries":3,"restartPolicyType":"ON_FAILURE","startCommand":"npm start"}}
